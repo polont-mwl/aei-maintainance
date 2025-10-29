@@ -1,1 +1,30 @@
-README
+# AEI Maintenance Page
+
+This repository contains a static maintenance page for AEI that can be served while the primary
+website is unavailable.
+
+## Local preview
+
+You can preview the page locally with any static file server. For example, using Python 3:
+
+```bash
+python -m http.server 8000
+```
+
+Then open <http://localhost:8000/index.html> in your browser.
+
+## Deployment
+
+Upload `index.html` to your static hosting provider (such as an S3 bucket, Azure Storage static
+website, or any CDN that supports serving static files). Configure the hosting service so that the
+page is returned for your maintenance hostname or as a temporary error/maintenance page.
+
+## Messaging
+
+The page displays the following message required by AEI:
+
+> We are experiencing network issues outside of our control. The website should be up and running soon.
+> Thank you for your patience. In the meantime, for sales inquiries please email powersales@aei.com for
+> support please email support@aei.com.
+
+Both contact email addresses are linked with `mailto:` URLs for quick access.
